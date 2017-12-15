@@ -1,4 +1,4 @@
-#Code Structure
+# Code Structure
 
  - TsSetup class, dealing with the checking, setup and preparation of input files and scripts to run pptis.
  - TsAnalysis class, dealing with the postprocessing and analysis of the results + producing graphs if required.
