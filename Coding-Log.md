@@ -8,3 +8,9 @@ Implemented function for import colvar.
 Added the extractFrame method, which extracts frame(s) with a CV value o range.
 The bit that matches frames and colvar values if the strides are different needs
 more work.
+
+### 18/12 G
+Moved extractFrame to tools.py.
+Implemented initWindow. As of now it created the directory tree, generates a config file
+and symlinks the original trajectory data to the data/ folder.
+Added PAR file recognition and generation.
