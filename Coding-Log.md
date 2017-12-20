@@ -14,3 +14,7 @@ Moved extractFrame to tools.py.
 Implemented initWindow. As of now it created the directory tree, generates a config file
 and symlinks the original trajectory data to the data/ folder.
 Added PAR file recognition and generation.
+
+### 20/12 G
+Minor aesthetic fixes.
+Started implementing SetUpRun method for preparing the files for the dynamics.
