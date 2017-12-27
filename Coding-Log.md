@@ -18,3 +18,8 @@ Added PAR file recognition and generation.
 ### 20/12 G
 Minor aesthetic fixes.
 Started implementing SetUpRun method for preparing the files for the dynamics.
+
+### 27/12 F
+Minor fixes.
+- There are a number of files that are loaded but are not necessary (e.g. ndx) we need to decide if we want to keep them or not and make them the user's responsibility. If we keep them then we could use gmx check to make sure they are not corrupted (at the moment we check only if there's a file).
+- I added a couple of minor things, but they are untested. Let me know if try them, otherwise I'll test them as soon as I have the chance. They are marked with the comment "UNTESTED!"
